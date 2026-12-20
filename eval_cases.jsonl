@@ -1,0 +1,38 @@
+{"text": "Ramesh ko do kilo cheeni, ek packet chai patti, total do sau bees, udhaar", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Ramesh", "total": 220, "payment": "credit"}}
+{"text": "Suresh ko ek kilo chawal aur ek litre tel, total ek sau assi rupaye, cash", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Suresh", "total": 180, "payment": "paid"}}
+{"text": "Priya ko do packet biscuit, sattar rupaye, udhaar", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Priya", "total": 70, "payment": "credit"}}
+{"text": "Ganesh kaka ne sava sau ka saman liya, paise baad mein dega", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Ganesh", "total": 125, "payment": "credit"}}
+{"text": "Anita tai la dedh kilo sakhar, saath rupaye, udhaar", "lang": "mr-IN", "split": "dev", "expected": {"customer": "Anita", "total": 60, "payment": "credit"}}
+{"text": "Vijay la don kilo kanda, shambhar rupaye, rokh", "lang": "mr-IN", "split": "dev", "expected": {"customer": "Vijay", "total": 100, "payment": "paid"}}
+{"text": "Sold two kilo rice to Mahesh for one hundred twenty rupees, paid in cash", "lang": "en-IN", "split": "dev", "expected": {"customer": "Mahesh", "total": 120, "payment": "paid"}}
+{"text": "Ramesh ko ek kilo cheeni diya", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Ramesh", "total": null, "payment": null}}
+{"text": "Ramesh ko teen kilo aata, ek sau paitees rupaye, udhaar", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Ramesh", "total": 135, "payment": "credit"}}
+{"text": "Sunita ko ek litre doodh aur ek packet bread, pachas rupaye, cash", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Sunita", "total": 50, "payment": "paid"}}
+{"text": "रमेश को दो किलो चीनी, एक सौ बीस रुपये, उधार", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Ramesh", "total": 120, "payment": "credit"}}
+{"text": "सुरेश ला एक किलो कांदा, चाळीस रुपये, रोख", "lang": "mr-IN", "split": "dev", "expected": {"customer": "Suresh", "total": 40, "payment": "paid"}}
+{"text": "Deepak ne do sau rupaye diye", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Deepak", "total": 200, "payment": "paid"}}
+{"text": "Meena tai la don packet chaha, shambhar rupaye, udhaar", "lang": "mr-IN", "split": "dev", "expected": {"customer": "Meena", "total": 100, "payment": "credit"}}
+{"text": "Kishor ko paanch kilo chawal, do sau pachas, khata mein likh do", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Kishor", "total": 250, "payment": "credit"}}
+{"text": "Pooja ko ek dozen ande, saath rupaye, UPI se", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Pooja", "total": 60, "payment": "paid"}}
+{"text": "Amit ko sabun diya, bees rupaye", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Amit", "total": 20, "payment": null}}
+{"text": "Ek kilo cheeni, pachas rupaye, cash", "lang": "hi-IN", "split": "dev", "expected": {"customer": null, "total": 50, "payment": "paid"}}
+{"text": "Rahul bhai ko teen packet maggi, chalis rupaye, baad mein dega", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Rahul", "total": 40, "payment": "credit"}}
+{"text": "Sold one litre oil to Neha for one fifty rupees, on credit", "lang": "en-IN", "split": "dev", "expected": {"customer": "Neha", "total": 150, "payment": "credit"}}
+{"text": "Give Vikas two kilo sugar, ninety rupees, he will pay later", "lang": "en-IN", "split": "dev", "expected": {"customer": "Vikas", "total": 90, "payment": "credit"}}
+{"text": "Anil paid two hundred rupees for rice and dal", "lang": "en-IN", "split": "dev", "expected": {"customer": "Anil", "total": 200, "payment": "paid"}}
+{"text": "Sachin la dhai sau rupayaancha saman dila, udhaar", "lang": "mr-IN", "split": "dev", "expected": {"customer": "Sachin", "total": 250, "payment": "credit"}}
+{"text": "Lata tai ne dedh sau rupaye dile", "lang": "mr-IN", "split": "dev", "expected": {"customer": "Lata", "total": 150, "payment": "paid"}}
+{"text": "Ganesh ko ek kilo namak, das rupaye, cash", "lang": "hi-IN", "split": "dev", "expected": {"customer": "Ganesh", "total": 10, "payment": "paid"}}
+{"text": "Rohit ko do bottle cold drink, sattar rupaye, udhaar", "lang": "hi-IN", "split": "test", "expected": {"customer": "Rohit", "total": 70, "payment": "credit"}}
+{"text": "Farida ko ek kilo dal, ek sau assi rupaye, cash", "lang": "hi-IN", "split": "test", "expected": {"customer": "Farida", "total": 180, "payment": "paid"}}
+{"text": "Dinesh ko aadha kilo chai patti, sava sau rupaye, udhaar", "lang": "hi-IN", "split": "test", "expected": {"customer": "Dinesh", "total": 125, "payment": "credit"}}
+{"text": "Pratik ko paanch sau rupaye ka saman, udhaar", "lang": "hi-IN", "split": "test", "expected": {"customer": "Pratik", "total": 500, "payment": "credit"}}
+{"text": "Kavita ko ek hazaar rupaye ka ration, udhaar", "lang": "hi-IN", "split": "test", "expected": {"customer": "Kavita", "total": 1000, "payment": "credit"}}
+{"text": "Ramesh ko do kilo cheeni", "lang": "hi-IN", "split": "test", "expected": {"customer": "Ramesh", "total": null, "payment": null}}
+{"text": "udhaar", "lang": "hi-IN", "split": "test", "expected": {"customer": null, "total": null, "payment": "credit"}}
+{"text": "Suresh ko T1 packet, tees rupaye, cash", "lang": "hi-IN", "split": "test", "expected": {"customer": "Suresh", "total": 30, "payment": "paid"}}
+{"text": "Tushar ko saat sau rupaye ka saman, udhaar", "lang": "hi-IN", "split": "test", "expected": {"customer": "Tushar", "total": 700, "payment": "credit"}}
+{"text": "Yogesh ko do packet biscuit, saath rupaye, udhaar", "lang": "hi-IN", "split": "test", "expected": {"customer": "Yogesh", "total": 60, "payment": "credit"}}
+{"text": "Hello hello Ramesh ko ek kilo cheeni, bees rupaye, cash", "lang": "hi-IN", "split": "test", "expected": {"customer": "Ramesh", "total": 20, "payment": "paid"}}
+{"text": "Shweta ko teen sau bees rupaye ka saman, cash", "lang": "hi-IN", "split": "test", "expected": {"customer": "Shweta", "total": 320, "payment": "paid"}}
+{"text": "Nilesh ne udhaar liya, ek sau paitees rupaye", "lang": "hi-IN", "split": "test", "expected": {"customer": "Nilesh", "total": 135, "payment": "credit"}}
